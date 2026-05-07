@@ -19,7 +19,7 @@
     "@react-native-firebase/messaging": "^7.4.2",
     "@react-navigation/drawer": "^5.8.5",
     "@react-navigation/native": "^5.7.0",
-    "axios": "^0.19.0",
+    "axios": "^1.16.0",
     "expo": "^38.0.8",
     "expo-device": "~2.2.1",
     "expo-secure-store": "~9.0.1",
